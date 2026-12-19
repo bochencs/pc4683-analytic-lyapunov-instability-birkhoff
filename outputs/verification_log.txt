@@ -1,0 +1,23 @@
+=== python3 -I -B verify_pc4683.py ===
+PASS symbolic identities and negative controls
+PASS 256 exact resonant transport stress cases
+PASS 6 finite polynomial twist error certificates
+Scope: algebra and finite estimates only.
+
+=== sh check_lean.sh ===
+'ResonantTransport.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.energy_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.phase_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.in_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.initial_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.escape_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.shear_symplectic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.twist_symplectic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResonantTransport.approach_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
